@@ -1,0 +1,11 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+user2
+*.pem
+logs/
+data/raw/
+data/processed/
+data/cache/
+tools/

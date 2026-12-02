@@ -1,0 +1,69 @@
+project: crispr-antibiotic-spacer-dynamics
+
+# Candidate cohorts supplied for verification. Names are labels, not inferred biology.
+studies:
+  - study_id: PrediRes
+    bioproject: PRJEB58157
+    candidate_name: PrediRes
+    table: shotgun
+  - study_id: PrediRes_virome
+    bioproject: PRJEB58815
+    candidate_name: PrediRes virome
+    table: virome
+  - study_id: Stanford_ciprofloxacin
+    bioproject: PRJNA974858
+    candidate_name: Stanford antibiotic study
+    table: shotgun
+  - study_id: Raymond_2016
+    bioproject: PRJEB8094
+    candidate_name: Raymond et al., 2016
+    table: shotgun
+  - study_id: Palleja_2018
+    bioproject: PRJEB20800
+    candidate_name: Palleja et al., 2018
+    table: shotgun
+  - study_id: Anthony_2022
+    bioproject: PRJNA664754
+    candidate_name: Anthony et al., 2022
+    table: shotgun
+  - study_id: Willmann_2015
+    bioproject: PRJEB10391
+    candidate_name: Willmann et al., 2015
+    table: shotgun
+  - study_id: Roodgar_2021
+    bioproject: PRJNA680579
+    candidate_name: Roodgar et al., 2021
+    table: shotgun
+  - study_id: Kang_2021
+    bioproject: PRJNA588313
+    candidate_name: Kang et al., 2021
+    table: shotgun
+  - study_id: Suez_2018
+    bioproject: PRJEB28097
+    candidate_name: Suez et al., 2018
+    table: shotgun
+  - study_id: DAV132
+    bioproject: PRJNA922086
+    candidate_name: DAV132 study
+    table: shotgun
+  - study_id: PRJNA715245
+    bioproject: PRJNA715245
+    candidate_name: Additional antibiotic cohort
+    table: shotgun
+
+paths:
+  roux_samples: data/raw/figshare/Supplementary_Data_File_2_samples.tsv
+  ena_dir: data/raw/ena
+  ncbi_dir: data/raw/ncbi
+  metadata_dir: data/metadata
+  results_dir: results
+
+missing_token: missing
+
+# Conditions used in the primary sample table. Anything else stays "missing".
+allowed_conditions:
+  - baseline
+  - treatment
+  - recovery
+  - control
+  - missing

@@ -1,0 +1,10 @@
+study_id	n_runs	n_biological_samples	n_subjects	max_runs_per_biological_sample	samples_with_technical_replicates	subject_id_status	timeline_status	notes
+Anthony_2022	289	289	20	1	0	parsed_from_sample_alias	recovered	Day 0 is the collection date of alias _S04. Treatment phase is study days 0-4; study day 5 is left missing because day 6 is described as the first post-treatment day. Subject 02 has no _S04 sample, so its study day and condition stay missing.
+DAV132	335	335	119	1	0	taken_from_biosample_attribute	not_recovered	
+Palleja_2018	114	57	12	2	57	parsed_from_sample_alias	not_recovered	
+PrediRes	2102	277	22	16	277	taken_from_biosample_attribute	not_recovered	
+Raymond_2016	1252	72	24	35	72	taken_from_biosample_attribute	not_recovered	
+Roodgar_2021	19	19	1	1	0	parsed_from_sample_alias	not_recovered	
+Stanford_ciprofloxacin	1040	1040	65	1	0	taken_from_biosample_attribute	not_recovered	
+Suez_2018	1048	1048	35	1	0	taken_from_biosample_attribute	not_recovered	
+Willmann_2015	12	12	2	1	0	parsed_from_sample_alias	recovered	Alias suffix 6 is the only sample with collection month 2014-01, consistent with the published day-28 sample. Suffixes 1-5 are mapped in numeric order to days 0, 1, 3, 6 and 8. Calendar treatment dates stay missing because ENA dates have month resolution.

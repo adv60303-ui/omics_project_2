@@ -1,0 +1,13 @@
+study_id	bioproject	publication	antibiotic	number_of_subjects	number_of_samples	number_of_timepoints	control_group_available	virome_available	metadata_source
+PrediRes	PRJEB58157	2024, 10.1186/s40168-023-01746-0, Perturbation and resilience of the gut microbiome up to 3 months after beta-lactams exposure in healthy volunteers	cefotaxime; ceftriaxone	22	277	13	no	yes	ENA read_run portal and ENA sample XML
+PrediRes_virome	PRJEB58815	2024, 10.1186/s40168-023-01746-0, same PrediRes paper; Europe PMC returned it for PRJEB58815	missing	0	0	0	no	yes	ENA read_run portal and ENA sample XML
+Stanford_ciprofloxacin	PRJNA974858	missing	ciprofloxacin	65	1040	16	no	no	ENA read_run portal and ENA sample XML
+Raymond_2016	PRJEB8094	missing	missing	24	72	3	yes	no	ENA read_run portal and ENA sample XML
+Palleja_2018	PRJEB20800	missing	missing	12	57	5	no	no	ENA read_run portal and ENA sample XML
+Anthony_2022	PRJNA664754	missing	Azithromycin; Cefpodoxime; Cefpodoxime with Azithromycin; Levofloxacin	20	289	15	no	no	ENA read_run portal and ENA sample XML
+Willmann_2015	PRJEB10391	missing	ciprofloxacin	2	12	6	no	no	ENA read_run portal and ENA sample XML
+Roodgar_2021	PRJNA680579	2021, 10.1101/gr.265058.120, Longitudinal linked-read sequencing reveals ecological and evolutionary responses of a human gut microbiome during antibiotic treatment	missing	1	19	19	no	no	ENA read_run portal and ENA sample XML
+Kang_2021	PRJNA588313	missing	missing	0	0	0	no	yes	ENA read_run portal and ENA sample XML
+Suez_2018	PRJEB28097	missing	missing	35	1048	12	yes	no	ENA read_run portal and ENA sample XML
+DAV132	PRJNA922086	2024, 10.1038/s41467-024-52373-8, The DAV132 colon-targeted adsorbent does not interfere with plasma concentrations of antibiotics but prevents antibiotic-related dysbiosis	9 recorded regimens	119	335	3	yes	no	ENA read_run portal and ENA sample XML
+PRJNA715245	PRJNA715245	missing	missing	0	0	0	no	no	ENA read_run portal and ENA sample XML

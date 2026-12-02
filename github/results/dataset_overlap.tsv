@@ -1,0 +1,13 @@
+study_id	bioproject	n_runs_collected	n_primary_runs	n_subjects_primary	n_processed_by_original_study	n_not_processed	n_unresolved_missing_identifier	n_present_in_spacerdb_with_spacers	n_processed_without_hq_spacers	spacerdb_note
+PrediRes	PRJEB58157	2102	2102	22	0	2102	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+PrediRes_virome	PRJEB58815	22	0	0	22	0	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+Stanford_ciprofloxacin	PRJNA974858	1284	1040	65	0	1284	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+Raymond_2016	PRJEB8094	1252	1252	24	1232	20	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+Palleja_2018	PRJEB20800	114	114	12	70	44	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+Anthony_2022	PRJNA664754	289	289	20	289	0	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+Willmann_2015	PRJEB10391	12	12	2	12	0	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+Roodgar_2021	PRJNA680579	19	19	1	19	0	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+Kang_2021	PRJNA588313	177	0	0	59	118	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+Suez_2018	PRJEB28097	5358	1048	35	1613	3745	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+DAV132	PRJNA922086	1445	335	119	0	1445	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers
+PRJNA715245	PRJNA715245	281	0	0	281	0	0	unresolved	unresolved	Supplementary Data File 2 lists mined metagenomes, not retained high-quality spacers

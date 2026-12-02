@@ -1,0 +1,13 @@
+run_accession	listed_in_roux	resolved_in_sample_tbl	spacer_query	n_spacers	n_hq_spacers	spacer_state
+ERR985522	yes	yes	succeeded	4356	1520	high_quality_spacers
+ERR985523	yes	yes	succeeded	3193	1029	high_quality_spacers
+ERR985524	yes	yes	succeeded	3080	1000	high_quality_spacers
+ERR985525	yes	yes	succeeded	712	179	high_quality_spacers
+ERR985526	yes	yes	succeeded	415	62	high_quality_spacers
+ERR985527	yes	yes	succeeded	2589	818	high_quality_spacers
+ERR985528	yes	yes	succeeded	595	111	high_quality_spacers
+ERR985529	yes	yes	succeeded	984	203	high_quality_spacers
+ERR985530	yes	yes	succeeded	786	211	high_quality_spacers
+ERR985531	yes	yes	succeeded	904	290	high_quality_spacers
+ERR985532	yes	yes	succeeded	705	185	high_quality_spacers
+ERR985533	yes	yes	succeeded	630	140	high_quality_spacers

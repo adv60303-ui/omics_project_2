@@ -1,0 +1,14 @@
+name: crispr-antibiotics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - pyarrow
+  - numpy
+  - matplotlib
+  - seaborn
+  - duckdb
+  - scipy
+  - statsmodels
+  - pyyaml
