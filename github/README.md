@@ -1,70 +1,94 @@
-# CRISPR-спейсеры кишечника после антибиотика
+# Gut CRISPR Spacer Dynamics Following Antibiotic Treatment
 
-Что происходит с набором CRISPR-спейсеров в кишечнике человека во время короткого курса антибиотика и после него. Основная когорта — Anthony et al. 2022 (PRJNA664754): 19 человек с поставленным днём 0. Willmann et al. 2015 (PRJEB10391) — два человека на ципрофлоксацине, отдельно и без объединения с Anthony. Участник 02 без дня 0 в временные графики не входит.
+This project investigates how the CRISPR spacer repertoire in the human gut changes during and after a short course of antibiotics. The primary cohort is Anthony et al. (2022, PRJNA664754), comprising 19 participants with an assigned day 0. Willmann et al. (2015, PRJEB10391), comprising two participants treated with ciprofloxacin, is analyzed separately and is not pooled with the Anthony cohort. Participant 02, for whom day 0 could not be assigned, is excluded from temporal analyses.
 
-Новая детекция кластера — это изменение обнаружения, не приобретение спейсера. Отсутствие вызова — не делеция. Общий CRISPR-повтор — не доказательство одного массива или одного штамма. Совпадение спейсера с вирусом — не инфекция и не причинная связь. Род из каталога — не штамм.
+A newly detected spacer cluster represents a change in detection, not necessarily spacer acquisition. The absence of a spacer call does not imply deletion. A shared CRISPR repeat does not establish that spacers belong to the same array or bacterial strain. A spacer match to a viral sequence does not demonstrate infection or causality. Genus-level taxonomic assignments do not provide strain-level identification.
 
-## Откуда данные
+## Data Sources
 
-- Спейсеры — вызовы SpacerDB по публичным метагеномам. Полная база SpacerDB, IMG/VR и глобальные вирусные каталоги не скачивались. Список просмотренных прогонов — Supplementary Data File 2 из Roux et al., Nature Microbiology, 2026 (doi:10.1038/s41564-026-02480-7), копия с портала NERSC.
-- Образцы и условия: `data/metadata/`. День 0 у Anthony ставится по суффиксу алиаса `_S04`. День 5 остаётся без условия. Лечение на графиках — дни 0–4, раннее восстановление — дни 6–119, позднее — день 120 и дальше.
-- Бактериальное сообщество — готовые профили Sandpiper (GTDB). Профили отсутствуют не у всех прогонов и не заменяются нулями.
-- Сырые FASTQ, сборки и большие промежуточные таблицы в этот каталог не входят.
+- **CRISPR spacers:** SpacerDB calls derived from publicly available metagenomes. The complete SpacerDB database, IMG/VR, and global viral catalogs were not downloaded. The list of screened sequencing runs was obtained from Supplementary Data File 2 of Roux et al., Nature Microbiology, 2026 (doi:10.1038/s41564-026-02480-7), using a copy hosted on the NERSC portal.
+- **Sample metadata and experimental conditions:** `data/metadata/`. For the Anthony cohort, day 0 is assigned using the `_S04` sample alias suffix. Day 5 remains unassigned. Treatment is defined as days 0–4, early recovery as days 6–119, and late recovery as day 120 onwards.
+- **Bacterial community composition:** precomputed Sandpiper profiles based on GTDB taxonomy. Profiles are unavailable for some sequencing runs, and missing values are not replaced with zeros.
+- Raw FASTQ files, assemblies, and large intermediate tables are not included in this repository.
 
-## Что получилось
+## Key Results
 
-У 19 человек Anthony число обнаруженных кластеров спейсеров на курсе ниже, чем до него: при покрытии ≥ 1 в среднем −293 кластера (интервал бутстрепа по участникам −405…−190). Оборот набора и до антибиотика уже высокий: расстояние Жаккара коротких пар до лечения около 0,79, курс добавляет около 0,04. К дню 120 и позже число кластеров возвращается, а исходный набор — нет: поздняя медиана богатства около 0,95 от последнего образца до лечения, удержание того набора около 0,31. Кто теряет больше видов, теряет больше кластеров спейсеров (Спирмен 0,78 по 19 людям).
+Across the 19 participants in the Anthony cohort, the number of detected spacer clusters decreased during antibiotic treatment compared with the pre-treatment period. At a coverage threshold of ≥ 1, the mean reduction was 293 clusters (participant-level bootstrap confidence interval: −405 to −190).
 
-Восемь отобранных случаев на уровне штамма остаются без достаточных доказательств. Единственные собранные массивы (участник 15, повтор Ac_12822) не делят спейсеры. У двух вирусов Willmann покрытие чтениями и вызов спейсера не образуют пару «до и после». Аллель протоспейсера не вызван.
+Spacer repertoire turnover was already high before antibiotic treatment. The Jaccard distance between pre-treatment samples collected at short time intervals was approximately 0.79, with antibiotic treatment associated with an additional increase of approximately 0.04.
 
-На уровне последовательностей, покрытие ≥ 1: около 60% набора дня ≥ 120 не было ни в одном образце до лечения, а из набора до лечения снова обнаруживается около 33%. 90% кластеров встречаются у одного человека. Самая большая доля судеб — транзиентные детекции.
+By day 120 and later, spacer cluster richness recovered, but the original spacer repertoire did not. Median late-recovery richness reached approximately 0.95 of the richness in the last pre-treatment sample, whereas retention of the original repertoire was approximately 0.31.
 
-Willmann из двух человек не повторяет падение у обоих и в подтверждающие тесты не входит.
+Participants with greater losses in bacterial species richness also exhibited greater losses in spacer cluster richness (Spearman's ρ = 0.78 across 19 participants).
 
-## Рисунки
+Eight selected strain-level cases provided insufficient evidence to establish specific evolutionary events. The only reconstructed CRISPR arrays (participant 15, repeat Ac_12822) shared no spacers. For two viruses in the Willmann cohort, viral read coverage and spacer detection did not establish a paired before-and-after observation. No protospacer allele could be called.
 
-Среднее богатство спейсеров вокруг курса. Точка дней 12–16 на линии не нарисована. Подтверждённые −293 считаются по всем образцам до лечения и на курсе.
+At the sequence level, using a coverage threshold of ≥ 1, approximately 60% of spacer clusters detected on day 120 or later had not been detected in any pre-treatment sample. Approximately 33% of pre-treatment clusters were detected again during late recovery. Around 90% of spacer clusters were detected in only one participant. Transient detection was the most frequent spacer fate category.
 
-![Богатство спейсеров](results/figures/stage7_relative_richness.png)
+The two-participant Willmann cohort did not reproduce the reduction in spacer richness in both individuals and was therefore excluded from confirmatory statistical tests.
 
-Число кластеров возвращается, исходный набор — нет. Синий — спейсеры референса, которые ещё обнаруживаются. Серый — спейсеры, которых в референсе не было. Это не приобретение.
+## Figures
 
-![Удержание набора](results/figures/stage7_richness_retention.png)
+### Spacer Richness During and After Antibiotic Treatment
 
-Изменение числа видов и изменение числа кластеров спейсеров относительно средней точки того же человека до лечения.
+Mean spacer cluster richness around the antibiotic treatment period. The data point corresponding to days 12–16 is omitted from the plotted line. The confirmed mean reduction of 293 clusters was calculated using all pre-treatment and treatment samples.
 
-![Связь с сообществом](results/figures/stage7_community_link.png)
+![Spacer richness](results/figures/stage7_relative_richness.png)
 
-Доли судеб кластеров и поздний набор: что сохранилось из образцов до лечения и чего в них не было.
+### Spacer Richness Recovery and Repertoire Retention
 
-![Судьбы спейсеров](results/figures/stage11_spacer_fate.png)
+Spacer cluster richness recovers, but the original repertoire does not. Blue indicates clusters from the reference sample that remain detectable. Gray indicates clusters that were not detected in the reference sample. These observations do not demonstrate spacer acquisition.
 
-Почти все кластеры обнаруживаются у одного человека.
+![Spacer repertoire retention](results/figures/stage7_richness_retention.png)
 
-![Общие кластеры](results/figures/stage11_sharing.png)
+### Association with Bacterial Community Dynamics
 
-Собранные массивы участника 15 не делят спейсеры. Баллы справа — приоритет для просмотра, не подтверждённое событие.
+Changes in bacterial species richness and spacer cluster richness relative to the corresponding participant's mean pre-treatment values.
 
-![Массивы](results/figures/stage11_array_evidence.png)
+![Association with bacterial community dynamics](results/figures/stage7_community_link.png)
 
-Покрытие трёх вирусов Willmann и покрытие связанного спейсера не совпадают по времени.
+### Spacer Cluster Fate
 
-![Вирусы и спейсеры](results/figures/stage11_spacer_phage.png)
+Distribution of spacer cluster fate categories and the composition of the late-recovery repertoire, distinguishing clusters previously detected in pre-treatment samples from those not detected before treatment.
 
-## Как устроен каталог
+![Spacer cluster fate](results/figures/stage11_spacer_fate.png)
 
-| Путь | Что это |
+### Spacer Sharing Across Participants
+
+The vast majority of spacer clusters are detected in only one participant, highlighting the individual-specific nature of CRISPR spacer repertoires.
+
+![Spacer sharing](results/figures/stage11_sharing.png)
+
+### CRISPR Array-Level Evidence
+
+The reconstructed CRISPR arrays from participant 15 share no spacers. The scores displayed on the right indicate priorities for further investigation rather than confirmed evolutionary events.
+
+![CRISPR array evidence](results/figures/stage11_array_evidence.png)
+
+### Spacer–Phage Dynamics
+
+Read coverage of three viruses in the Willmann cohort and coverage of the associated spacers do not coincide temporally.
+
+![Spacer–phage dynamics](results/figures/stage11_spacer_phage.png)
+
+## Repository Structure
+
+| Path | Description |
 |---|---|
-| `results/figures/` | Семь рисунков выше |
-| `data/metadata/` | Исследования, образцы, связь run и образца |
-| `scripts/` | Каталог образцов, выгрузка спейсеров и рисунки стадий 7 и 11 |
-| `notebooks/` | Короткие пояснения к таблицам спейсеров, времени, тестам и сообществу |
-| `config.yaml` | Исследования-кандидаты и допустимые условия |
-| `environment.yml` | Окружение Python |
+| `results/figures/` | The seven figures presented above |
+| `data/metadata/` | Studies, sample metadata, and sequencing run-to-sample mappings |
+| `scripts/` | Sample catalog construction, spacer retrieval, and figure generation for stages 7 and 11 |
+| `notebooks/` | Brief documentation of spacer tables, temporal analyses, statistical tests, and bacterial community analysis |
+| `config.yaml` | Candidate studies and accepted experimental conditions |
+| `environment.yml` | Python environment specification |
 
-В репозитории нет ключей, FASTQ, выгрузок SpacerDB, профилей Sandpiper и больших таблиц результатов.
+The repository does not contain access credentials, FASTQ files, SpacerDB exports, Sandpiper profiles, or large result tables.
 
-Пересчёт рисунков требует локальных таблиц спейсеров и профилей Sandpiper. Их здесь нет. Каталог образцов собирается так:
+## Reproducibility
+
+Reproducing the figures requires local spacer tables and Sandpiper profiles, which are not included in this repository.
+
+The sample catalog can be constructed using the following commands, provided that the required input files are available locally:
 
 ```bash
 conda env create -f environment.yml
@@ -74,4 +98,4 @@ python scripts/build_catalogue.py
 python -m unittest tests/test_catalogue.py
 ```
 
-`fetch_sample_attributes.py` читает таблицы прогонов ENA из `data/raw/ena/` и список образцов Roux. Эти сырые таблицы в каталог не включены.
+The `fetch_sample_attributes.py` script reads ENA sequencing run tables from `data/raw/ena/` and the sample list provided by Roux et al. These raw input tables are not included in the repository.
